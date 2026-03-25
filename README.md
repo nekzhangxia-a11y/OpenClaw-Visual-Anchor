@@ -25,3 +25,14 @@ The script will generate watermarked previews and simulate the OpenClaw chat int
 
 Type a command like Download 1-A in the terminal to see the interception and lossless delivery in action!
 Crafted with passion by Nek.
+
+## ⚖️ License & Commercial Usage (版权与商业使用)
+
+**For Personal & Educational Use (个人与教育用途):** Free to use, modify, and distribute for non-commercial purposes. 
+(个人学习、技术研究、非盈利开源项目可免费使用本代码。)
+
+**For Commercial Use (商业用途):**
+Using this plugin or its core logic in commercial products, enterprise environments, or any profit-generating services requires a commercial license. Please contact the author for commercial authorization.
+(严禁未经授权将本代码或核心逻辑用于任何商业产品、企业内部流程或盈利性服务。如需商业授权，请联系作者购买。)
+
+*📩 Contact for License:* [nekzhang@live.cn]
