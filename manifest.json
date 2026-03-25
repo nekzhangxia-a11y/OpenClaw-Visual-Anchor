@@ -1,0 +1,8 @@
+{
+  "plugin_name": "Visual Anchor Pro",
+  "version": "1.1.0",
+  "author": "Nek",
+  "description": "The ultimate middleware solving AI 'visual amnesia'. Features: 1. Visual Anchoring: Automatically adds non-intrusive, semi-transparent labels (e.g., [1-A]) to AI-generated images. 2. Lossless Original Mapping: Silently retains clean original images and intercepts chat commands to deliver unwatermarked files via Markdown links.",
+  "type": "middleware",
+  "entry_point": "python3 magic.py"
+}
